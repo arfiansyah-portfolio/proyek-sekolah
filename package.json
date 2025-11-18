@@ -1,0 +1,28 @@
+{
+  "name": "proyek-sekolah",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "@supabase/supabase-js": "^2.76.1",
+    "@vueup/vue-quill": "^1.2.0",
+    "browser-image-compression": "^2.0.2",
+    "nuxt": "^4.1.3",
+    "swiper": "^12.0.2",
+    "vue": "^3.5.22",
+    "vue-quill-editor": "^3.0.6",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@nuxtjs/supabase": "^2.0.1",
+    "prisma": "^6.17.1",
+    "supabase": "^2.53.6"
+  }
+}
